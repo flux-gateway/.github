@@ -30,6 +30,16 @@ Transparent pay-as-you-go billing with self-service electronic invoicing for ind
 - **Built for Coding Agents** — Ready-to-use configuration templates for Claude Code, Codex CLI, Cursor, Cline, and Cherry Studio.
 - **Transparent Billing & Invoicing** — Pay-as-you-go metering with clear usage logs and self-service electronic invoicing for individual and team reimbursement.
 
+## Team Collaboration & Spend Controls
+
+Built for small engineering teams needing shared billing and per-member cost governance:
+
+- **Shared Balance, Isolated Keys**: The team owner funds one balance and shares group entitlements, while each member creates their own team API keys without viewing other members' usage or the owner's balance.
+- **Daily / Weekly / Monthly Limits**: Configure default or per-member spending caps that enforce immediately to prevent runaway agent sessions.
+- **Usage Trends & Member Comparisons**: Owners see a per-member breakdown in usage logs alongside **member spending trend** and **member spending comparison** charts for straightforward cost reconciliation.
+- **Instant Access Revocation**: Disabling a key, removing a member, or pausing a team takes effect immediately with zero cache delay (10 member seats by default; contact support for more).
+- **Quick Links**: [Team Console](https://tryflux.net/team) · [Team Documentation](https://docs.tryflux.net/en/docs/flux/team)
+
 ## Billing & Electronic Invoicing
 
 - **Transparent Pay-As-You-Go**: Clear per-request usage logs and cost breakdowns with no hidden lock-in.
